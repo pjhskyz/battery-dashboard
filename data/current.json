@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-25",
-  "updated_at": "2026-12-25T16:25:38.950294+00:00",
+  "as_of": "2026-12-26",
+  "updated_at": "2026-12-26T04:42:13.167302+00:00",
   "commodities": {
     "nickel": {
       "title": "니켈 SHFE (NI0)",
@@ -9,14 +9,14 @@
       "source_url": "https://finance.sina.com.cn/futures/quotes/NI0.shtml",
       "decimals": 0,
       "type": "single",
-      "latest": 110750.0,
+      "latest": 110810.0,
       "points": 2274,
       "returns": {
-        "1D": -15.98,
-        "1W": -17.28,
-        "1M": -17.23,
-        "3M": -19.89,
-        "6M": -11.55
+        "1D": -15.93,
+        "1W": -17.23,
+        "1M": -17.19,
+        "3M": -19.85,
+        "6M": -11.5
       },
       "series": [
         {
@@ -18204,11 +18204,11 @@
           "volume": 160294.0
         },
         {
-          "date": "205443.000",
+          "date": "203827.000",
           "open": 110050.0,
           "high": 111520.0,
           "low": 109360.0,
-          "value": 110750.0,
+          "value": 110810.0,
           "volume": null
         }
       ]
